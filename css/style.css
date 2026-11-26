@@ -710,7 +710,7 @@ code {
   font-size: 13px;
   font-weight: bold;
   color: #979797;
-  background: #d9d9d9;
+  background: rgb(84.9803921569%, 84.9803921569%, 84.9803921569%);
   content: "Code";
 }
 .highlight.html > table::after {
@@ -909,8 +909,8 @@ code {
   padding: 2px 7px;
   font-size: 13px;
   font-weight: bold;
-  color: #b1b1b1;
-  background: #e0e0e0;
+  color: rgb(69.2156862745%, 69.2156862745%, 69.2156862745%);
+  background: rgb(87.9803921569%, 87.9803921569%, 87.9803921569%);
   z-index: 20;
   overflow-x: hidden;
   box-sizing: border-box;
